@@ -27,10 +27,9 @@ const S=[
 ['เครื่องคิดเลข','Desmos วิทยาศาสตร์','https://www.desmos.com/scientific?lang=th','calc'],
 ['ChatGPT','ผู้ช่วย AI','https://chatgpt.com/','ai'],
 ['ไฟล์และเอกสาร','โฟลเดอร์ Google Drive','https://drive.google.com/drive/mobile/folders/1zgVWnZat93HhyysAUs87Z7znxF0_PVb7','folder']]},
-{id:'school',p:'nex/guide.webp',t:'โรงเรียนของเรา',s:'ทำความรู้จักโรงเรียน กิจกรรม และระเบียบ',l:[
-['แนะนำโรงเรียน','ประวัติและข้อมูลโรงเรียน','https://sites.google.com/view/mfbspsm/'+encodeURIComponent('แนะนำโรงเรยน'),'school',1],
-['กิจกรรมเสริมหลักสูตร','ชุมนุมและกิจกรรม','https://sites.google.com/view/mfbspsm/'+encodeURIComponent('กจกรรมเสรมหลกสตร'),'star'],
-['การแต่งกายนักเรียน','ระเบียบเครื่องแต่งกาย','https://home.e-spsm.online/','shirt'],
+{id:'school',p:'nex/guide.webp',t:'โรงเรียนของเรา',s:'ทำความรู้จักโรงเรียนและระเบียบต่าง ๆ',l:[
+['แนะนำโรงเรียน','วิดีโอแนะนำโรงเรียน','https://youtu.be/md8Ho1eh6Qw','school',1],
+['การแต่งกายนักเรียน','ระเบียบเครื่องแต่งกาย','https://home.e-spsm.online/'+encodeURI('การแต่งกายนักเรียนโรงเ')+'/','shirt'],
 ['เว็บไซต์โรงเรียน','home.e-spsm.online','https://home.e-spsm.online/','book'],
 ['ระบบสาธารณะ','oph.e-spsm.online','https://oph.e-spsm.online/public/','doc'],
 ['เอกสารสแกน','ไฟล์ PDF ของโรงเรียน','https://home.e-spsm.online/wp-content/uploads/2023/04/scan.pdf','doc']]},
