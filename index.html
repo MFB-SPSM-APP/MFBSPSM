@@ -1,1 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MFB.SPSM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top"><div class="wrap">
+  <a class="logo" href="#top"><b>N</b>MFB.SPSM</a>
+  <div class="navl">
+    <a href="#focus">โฟกัส</a><a href="#major">หลักสูตร MFB</a><a href="#weather">อากาศ</a><a href="#study">เรียน</a><a href="#school">โรงเรียน</a><a href="#news">ข่าวสาร</a><a href="#fun">ผ่อนคลาย</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="tag">✦ Explore · Learn · Connect</div>
+    <h1 id="greet">สวัสดี นักเรียน MFB</h1>
+    <p>Mathematics of Finance Bilingual Program · ทุกอย่างที่ต้องใช้ในวันเรียน ระบบนักเรียน เครื่องมือเรียน ข่าว และข้อมูลหลักสูตร อยู่ในหน้านี้</p>
+    <div class="cw"><div><div class="clock" id="clock">--:--</div><div class="date" id="date"></div></div><a class="chip" id="wxchip" href="#weather" aria-label="สภาพอากาศตอนนี้"></a></div>
+    <label class="search"><input id="q" type="search" placeholder="ค้นหา เช่น SPSM, เครื่องคิดเลข, ข่าว" aria-label="ค้นหาลิงก์"><span>ค้นหา</span></label>
+  </div>
+  <div class="mas"><div class="bub">สวัสดี! เราคือ <b>NEX</b> ผู้ช่วยของคุณใน MFB.SPSM</div><img onerror="this.style.display='none'" src="nex/welcome.webp" alt="NEX มาสคอต MFB โบกมือต้อนรับ"></div>
+</div></header>
+
+<section class="sec" id="focus"><div class="wrap fz">
+  <div class="fzt"><h2>โหมดโฟกัสกับ NEX</h2><p class="sub">ตั้งเวลา อ่านให้สุด แล้วพักให้พอ NEX จะนั่งอ่านเป็นเพื่อน</p><img onerror="this.style.display='none'" id="fzimg" src="nex/learn.webp" alt="NEX กำลังอ่านหนังสือ"></div>
+  <div class="timer" aria-label="ตัวจับเวลาอ่านหนังสือ">
+    <h2>ตัวจับเวลา</h2>
+    <div class="tm" id="modes"></div>
+    <div class="ring">
+      <svg viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><circle cx="60" cy="60" r="52" fill="none" stroke="#ffffff22" stroke-width="10"/><circle id="arc" cx="60" cy="60" r="52" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="0"/></svg>
+      <div class="t" id="tt">25:00</div>
+    </div>
+    <div class="ctl"><button class="go" id="go">เริ่ม</button><button class="rs" id="rs">รีเซ็ต</button></div>
+    <div class="done" id="done"></div>
+  </div>
+</div></section>
+
+<section class="sec" id="major"><div class="wrap">
+  <div class="mjh">
+    <div>
+      <div class="en">MATHEMATICS OF FINANCE BILINGUAL PROGRAM · MFB</div>
+      <h2>วิชาเอกคณิตศาสตร์การเงิน</h2>
+      <p class="th">รูปแบบการเรียนรู้ทวิภาษา โรงเรียนสาธิตมหาวิทยาลัยศรีนครินทรวิโรฒ ประสานมิตร (ฝ่ายมัธยม)</p>
+      <div class="quote"><b>“ทักษะทางการเงิน ถือเป็นรากฐานสำคัญในการดำรงชีวิต”</b><small>FINANCIAL SKILLS ARE A FOUNDATION FOR LIFE</small></div>
+      <p class="d">หลักสูตรนี้พัฒนาผู้เรียนให้เข้าใจแนวคิดทางคณิตศาสตร์กับการเงิน เพื่อวิเคราะห์และแก้ปัญหาการเงินอย่างเป็นระบบ แล้วนำไปใช้กับสถานการณ์จริง เช่น การใช้จ่าย การออม การลงทุน และการบริหารความเสี่ยง เพื่อความเป็นอยู่ทางการเงินที่ดี (Financial Well-being) อย่างยั่งยืน</p>
+      <p class="d">ส่งเสริมทักษะการคิดวิเคราะห์ การสื่อความหมายทางคณิตศาสตร์ การเชื่อมโยงความรู้ระหว่างคณิตศาสตร์กับการเงิน การให้เหตุผลเชิงตรรกะ ความคิดสร้างสรรค์ และการสื่อสารด้วยภาษาอังกฤษ</p>
+    </div>
+    <div class="poster"><img onerror="this.style.display='none'" class="pp" src="nex/poster.webp" alt="โปสเตอร์หลักสูตร Mathematics of Finance Bilingual Program"><img onerror="this.style.display='none'" class="nx" src="nex/finance.webp" alt="NEX ถือเครื่องคิดเลข"></div>
+  </div>
+
+  <div class="blk"><h3>รายวิชาเพิ่มเติมวิชาเอก</h3><div class="cs" id="courses"></div></div>
+
+  <div class="blk"><h3>คณะที่ศึกษาต่อในอนาคต</h3>
+    <div class="fac"><div>บริหารธุรกิจ<small>Business Administration</small></div><div>พาณิชยศาสตร์และการบัญชี<small>Commerce &amp; Accountancy</small></div><div>เศรษฐศาสตร์<small>Economics</small></div></div>
+    <p class="fnote">รวมถึงสาขาที่เกี่ยวข้องกับการเงิน การจัดการข้อมูล คณิตศาสตร์ และสถิติ</p></div>
+
+  <div class="blk duo">
+    <div><h4>กิจกรรมเสริมหลักสูตร</h4><p>ศึกษาดูงานทั้งภายในและภายนอก ที่เกี่ยวข้องกับคณิตศาสตร์และการเงิน</p></div>
+    <div><h4>กระบวนการจัดการเรียนรู้</h4><p>เน้นให้เข้าใจหลักการและลงมือปฏิบัติจริง เชื่อมโยงคณิตศาสตร์ สถิติ และคอมพิวเตอร์อย่างเป็นระบบ พร้อมฝึกสื่อสารทั้งภาษาไทยและภาษาอังกฤษ</p></div>
+  </div>
+  <p class="fol">ติดตามข่าวสารได้ที่ Facebook และ Instagram: <b>MATHSPSM</b></p>
+</div></section>
+
+<section class="sec" id="weather"><div class="wrap">
+  <div class="sh"><div><h2>สภาพอากาศ</h2><p class="sub">อากาศตอนนี้และพยากรณ์ 5 วัน ก่อนออกจากบ้านเช็กก่อน</p></div><img onerror="this.style.display='none'" src="nex/idea.webp" alt="NEX" loading="lazy"></div>
+  <div class="cities" id="cities"></div>
+  <div class="wx" id="wxon">
+    <div class="wxm">
+      <div class="now"><span id="wxi"></span><div><div class="tmp" id="wxt">--°</div><div class="cond" id="wxc">กำลังโหลด…</div></div></div>
+      <div class="st"><div><small id="l1">รู้สึกเหมือน</small><b id="wxf">--</b></div><div><small id="l2">ความชื้น</small><b id="wxh">--</b></div><div><small id="l3">ลม</small><b id="wxw">--</b></div></div>
+      <p class="wxnote" id="wxu"></p>
+    </div>
+    <div class="days" id="wxd"></div>
+  </div>
+  <div class="wxoff" id="wxoff"><p>ข้อมูลจังหวัดนี้จะขึ้นสดเมื่อเปิดผ่าน Google Sites</p><a href="https://www.tmd.go.th/weather/province/bangkok" target="_blank" rel="noopener">ดูพยากรณ์จากกรมอุตุนิยมวิทยา</a></div>
+</div></section>
+<main id="sections"></main>
+<div class="wrap"><p class="empty" id="empty">ไม่เจอลิงก์ที่ค้นหา ลองคำอื่นดูนะ</p></div>
+
+<section class="meet" id="nex"><div class="wrap">
+  <img onerror="this.style.display='none'" src="nex/hero.webp" alt="NEX ในท่าประจำตัว" loading="lazy">
+  <div><div class="tag">MFB SPSM</div><h2>NEX</h2><div class="k">Your Smart Companion in MFB Digital Hub</div><p>มาสคอตประจำโครงการ MFB ที่อยู่ทุกมุมของเว็บนี้ คอยพาไปเจอระบบนักเรียน เครื่องมือเรียน และข่าวสาร ครบในที่เดียว</p><div class="chips"><span>Explore</span><span>Learn</span><span>Connect</span></div></div>
+</div></section>
+
+<section class="ig"><div class="wrap">
+  <img onerror="this.style.display='none'" class="by" src="nex/bye.webp" alt="NEX โบกมือลา" loading="lazy">
+  <div><h2>ติดตามโครงการ MFB</h2><p>กิจกรรม ประกาศ และภาพบรรยากาศ อัปเดตทาง Instagram</p></div>
+  <div class="btns"><a href="https://www.instagram.com/mfbprogramspsm">@mfbprogramspsm</a><a href="https://www.instagram.com/bilingual.spsm">@bilingual.spsm</a></div>
+</div></section>
+<footer><div class="wrap">
+  <span>MFB.SPSM · มาสคอต NEX</span>
+  <span><a href="https://home.e-spsm.online/">เว็บไซต์โรงเรียน</a> · <a href="https://sites.google.com/view/mfbspsm/home">เว็บ Google Sites เดิม</a></span>
+</div></footer>
+
 <script src="app.js"></script>
+</body>
+</html>
