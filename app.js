@@ -73,13 +73,5 @@ go.addEventListener('click',()=>{if(run){stop();return}
  run=setInterval(()=>{left=Math.max(0,Math.round((end-Date.now())/1000));draw();if(!left){stop();fz.src='nex/success.webp';done.textContent=M[cur][1]>=25?'ครบแล้ว เก่งมาก พักสักหน่อยนะ':'หมดเวลาพัก กลับมาลุยต่อ'}},250)});
 document.getElementById('rs').addEventListener('click',()=>set(cur));
 draw();
-
-const C=[['กรุงเทพฯ',13.7563,100.5018],['สมุทรปราการ',13.5991,100.5998],['นนทบุรี',13.8621,100.5144],['เชียงใหม่',18.7883,98.9853],['ขอนแก่น',16.4322,102.8236],['ภูเก็ต',7.8804,98.3923]];
-const W=c=>c==0?['ท้องฟ้าแจ่มใส','sun']:c<=2?['มีเมฆบางส่วน','pc']:c==3?['เมฆมาก','cl']:c<=48?['มีหมอก','fog']:c<=57?['ฝนปรอย','rain']:c<=67?['ฝนตก','rain']:c<=77?['หิมะ','cl']:c<=82?['ฝนตกเป็นช่วง','rain']:['พายุฝนฟ้าคะนอง','storm'];
-const IC={sun:'<circle cx="32" cy="32" r="12" fill="#f2c14e"/><g stroke="#f2c14e" stroke-width="4" stroke-linecap="round"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g>',
-cl:'<path d="M18 48a11 11 0 0 1 1-22 15 15 0 0 1 28 4 9 9 0 0 1-1 18z" fill="#cfe0ff"/>',
-pc:'<circle cx="24" cy="22" r="10" fill="#f2c14e"/><path d="M20 50a10 10 0 0 1 1-20 14 14 0 0 1 26 4 8 8 0 0 1-1 16z" fill="#e6efff"/>',
-fog:'<path d="M18 36a11 11 0 0 1 1-22 15 15 0 0 1 28 4 9 9 0 0 1-1 18z" fill="#b8c8e8"/><g stroke="#b8c8e8" stroke-width="4" stroke-linecap="round"><path d="M12 46h40M18 54h28"/></g>',
-rain:'<path d="M18 40a11 11 0 0 1 1-22 15 15 0 0 1 28 4 9 9 0 0 1-1 18z" fill="#cfe0ff"/><g stroke="#60a5fa" stroke-width="4" stroke-linecap="round"><path d="M22 46l-3 8M34 46l-3 8M46 46l-3 8"/></g>',
-storm:'<path d="M18 38a11 11 0 0 1 1-22 15 15 0 0 1 28 4 9 9 0 0 1-1 18z" fill="#9fb3e6"/><path d="M34 40l-8 12h7l-4 10 12-15h-7l5-7z" fill="#f2c14e"/>'};
-const sv
+const s2=document.createElement('script');s2.src='app2.js';document.body.appendChild(s2);
+}
